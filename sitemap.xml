@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="http://127.0.0.1:3000/encantados/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>http://127.0.0.1:3000/encantados/</loc>
+</url>
+<url>
+<loc>http://127.0.0.1:3000/encantados/encantados-personagens-vivos/cameras-escondidas/</loc>
+</url>
+<url>
+<loc>http://127.0.0.1:3000/encantados/encantados-personagens-vivos/domingo-animado-com-emilia-and-narizinho/</loc>
+</url>
+<url>
+<loc>http://127.0.0.1:3000/encantados/encantados-personagens-vivos/emilia-e-patati-and-patata/</loc>
+</url>
+<url>
+<loc>http://127.0.0.1:3000/encantados/encantados-personagens-vivos/emilia-podtudo/</loc>
+</url>
+<url>
+<loc>http://127.0.0.1:3000/encantados/encantados-personagens-vivos/emilia-visita/</loc>
+</url>
+<url>
+<loc>http://127.0.0.1:3000/encantados/encantados-personagens-vivos/o-picapau-amarelo/</loc>
+</url>
+<url>
+<loc>http://127.0.0.1:3000/encantados/encantados-personagens-vivos/pilulas-da-emilia/</loc>
+</url>
+<url>
+<loc>http://127.0.0.1:3000/encantados/encantados-personagens-vivos/recebido-da-emilia/</loc>
+</url>
+</urlset>

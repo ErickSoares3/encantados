@@ -2,8 +2,8 @@
     "version": "https://jsonfeed.org/version/1",
     "title": "Encantados",
     "description": "",
-    "home_page_url": "http://127.0.0.1:3000/encantados",
-    "feed_url": "http://127.0.0.1:3000/encantados/feed.json",
+    "home_page_url": "https://github.com/ErickSoares3/encantados.github.io",
+    "feed_url": "https://github.com/ErickSoares3/encantados.github.io/feed.json",
     "user_comment": "",
     "author": {
         "name": "Erick"

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>Encantados</title>
-    <link href="http://127.0.0.1:3000/encantados/feed.xml" rel="self" />
-    <link href="http://127.0.0.1:3000/encantados" />
+    <link href="https://github.com/ErickSoares3/encantados.github.io/feed.xml" rel="self" />
+    <link href="https://github.com/ErickSoares3/encantados.github.io" />
     <updated>1969-12-31T21:00:00-03:00</updated>
     <author>
         <name>Erick</name>
     </author>
-    <id>http://127.0.0.1:3000/encantados</id>
+    <id>https://github.com/ErickSoares3/encantados.github.io</id>
 
 </feed>

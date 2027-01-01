@@ -1,3 +1,3 @@
 User-agent: *
 Disallow:
-Sitemap: https://github.com/ErickSoares3/encantados.github.io/sitemap.xml
+Sitemap: https://ericksoares3.github.io/encantados/sitemap.xml
